@@ -1,0 +1,43 @@
+name: 发布协作任务
+description: 发布由进迭整理的上游贡献、软件适配、测试验证或专项任务。
+title: "[任务] "
+body:
+  - type: input
+    id: project
+    attributes:
+      label: 对应软件、仓库或活动
+      description: 写明原项目、仓库或专项名称，并附链接。
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: 任务目标和当前进展
+      description: 说明要解决的问题、目前进展及希望开发者参与的部分。
+    validations:
+      required: true
+  - type: textarea
+    id: starting-point
+    attributes:
+      label: 已有实现和复现材料
+      description: 填写相关 Issue 或 PR、代码版本、运行环境、命令及现有结果。
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: 交付内容和验收方式
+      description: 写明代码、测试结果或报告应提交到哪里，以及由谁确认完成。
+    validations:
+      required: true
+  - type: textarea
+    id: support
+    attributes:
+      label: 可协调的支持
+      description: 说明技术答复、开发环境或其他已有支持安排。尚未确定的内容请标注待协调。
+  - type: input
+    id: contact
+    attributes:
+      label: 任务对接人
+      description: 填写 GitHub 账号或团队；尚未确定时写待协调。
+    validations:
+      required: true
+
