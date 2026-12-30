@@ -1,23 +1,26 @@
 # SpacemiT Open Contributions
 
-进迭时空的全年开放开源协作任务仓库，提供任务认领和开发者项目提案入口。
+进迭时空面向个人开发者、开源社区和高校团队的开源协作仓库，全年开放。你可以认领上游贡献、软件适配和测试任务，也可以提出自己的项目计划，分享已经完成的工作。
+
+[参与指南](CONTRIBUTING.md) · [查看任务与讨论](https://github.com/spacemit-com/spacemit-open-contributions/issues) · [查看已合并的贡献](https://github.com/spacemit-com/spacemit-open-contributions/pulls?q=is%3Apr%20is%3Amerged)
+
+## 活动与任务
+
+活动和任务持续更新。点名称查看规则、模板和成果目录，点 Issue 数量查看认领进度。
+
+| 活动 | 参与内容 | 开放安排（北京时间） | 未关闭的 Issue |
+| --- | --- | --- | --- |
+| [进迭时空 AI 软件栈共建计划](ai-software-stack-co-dev-program/) · [EN](ai-software-stack-co-dev-program/README.en.md) | 在 K1 或 K3 上适配模型、优化算子 | 2026-12-30 12:00 至 2027-01-13 12:00 | [![查看共建计划的 Issue](https://img.shields.io/github/issues-search?query=repo%3Aspacemit-com%2Fspacemit-open-contributions%20is%3Aissue%20is%3Aopen%20in%3Atitle%20%22AI%20%E8%BD%AF%E4%BB%B6%E6%A0%88%E5%85%B1%E5%BB%BA%E8%AE%A1%E5%88%92%22&label=Open)](https://github.com/spacemit-com/spacemit-open-contributions/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20%22AI%20%E8%BD%AF%E4%BB%B6%E6%A0%88%E5%85%B1%E5%BB%BA%E8%AE%A1%E5%88%92%22) |
+| [悬赏任务](Bounty-Task/) | 上游补测、软件适配、具身智能项目验证 | 逐题开放，名额与期限见各任务 | [![查看悬赏任务的 Issue](https://img.shields.io/github/issues-search?query=repo%3Aspacemit-com%2Fspacemit-open-contributions%20is%3Aissue%20is%3Aopen%20in%3Atitle%20%22%E6%82%AC%E8%B5%8F%22&label=Open)](https://github.com/spacemit-com/spacemit-open-contributions/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20%22%E6%82%AC%E8%B5%8F%22) |
 
 ## 参与方式
 
-- **认领任务**：进迭将整理好的上游贡献、软件适配、测试验证和专项需求发布为 [Issue](https://github.com/spacemit-com/spacemit-open-contributions/issues)。开发者在 Issue 下认领、讨论和更新进展。代码提交到对应项目仓库，完成后把 PR 或测试结果链接回复到任务 Issue。
-- **提交项目提案**：开发者通过 [Pull Request](https://github.com/spacemit-com/spacemit-open-contributions/pulls) 向对应活动目录提交自己的开源项目、创意或适配计划，在 PR 中说明项目背景、目标、进展和希望获得的支持。讨论通过后，可继续维护项目材料和成果。
+- **认领已有任务**　在任务 Issue 下留言，说明准备做什么，在原帖更新进度。完成后按任务要求提交成果，附上报告或上游 PR 链接。
+- **提交项目或成果**　参加活动时，按对应目录的模板提交 Pull Request（PR）。有自己的开源想法、适配计划或已有成果，也可以直接[提交项目提案](CONTRIBUTING.md#projects)。
+- **[需求收集](upstream-requests/)（WIP · 正在建设中，待开放）**　开放后将全年接收开发者反馈的上游问题。进迭评估后，可发布为悬赏任务或由官方团队直接修复。
 
-## 活动
+## 成果与后续
 
-> 持续更新中，当前信息以仓库最新记录为准。
+代码修改提交到原项目仓库。这里保留任务讨论、评审意见和成果链接，方便其他开发者复现结果、继续开发。维护者会在任务 Issue 中跟进上游的评审和采用情况。
 
-- [开源转译天梯榜](open-source-translation-leaderboard/README.md)
-- [K3 AI 推理实战](ai-software-stack-hands-on/README.md)
-
-## 与芯火计划的关系
-
-芯火计划展示任务和活动并引导开发者参与。本仓库承接具体协作、讨论和成果记录。板卡申请等入口由芯火计划页面承载。
-
-参与说明见 [CONTRIBUTING.md](CONTRIBUTING.md)。
-
-
+芯火计划的板卡申领和任务广场请关注进迭开发者社区。
