@@ -1,10 +1,12 @@
 # 性能优化 · Performance
 
-[赛题 Issue / Task Issue](https://github.com/spacemit-com/spacemit-open-contributions/issues?q=is%3Aissue%20in%3Atitle%20%22K3AI2026PERF%22) · [活动规则](../README.md) · [English rules](../README.en.md) · [作品模板 / Report template](../TEMPLATE.md)
+**[性能优化 · 前往 Issue #2 留言报名](https://github.com/spacemit-com/spacemit-open-contributions/issues/2)** · [English](#english) · [活动规则](../README.md) · [English rules](../README.en.md) · [作品模板 / Report template](../TEMPLATE.md)
 
 ## 选你想优化的算子
 
-从已有算子测试或真实推理任务出发，任选一个 SpineKernel 或 SpineTriton 算子。可以修改实现、调整分块参数，或测试同一项优化在哪些输入尺寸下有效。请按设备与软件版本选择可运行的实现，并在赛题 Issue 下说明算子、设备、测试计划和云真机需求。
+从已有算子测试或真实推理任务出发，任选一个 SpineKernel 或 SpineTriton 算子。可以修改实现、调整分块参数，或测试同一项优化在哪些输入尺寸下有效。请按设备与软件版本选择可运行的实现。
+
+留言即可报名，例如 `【报名】对比 GEMM 分块参数`。需要 K3 云真机时，在留言末尾加上“申请 K3 云真机”，再[填写申请表](../README.md#cloud)。提交作品时，PR 正文首行写 `Refs #2`。
 
 ## 实测与交付
 
@@ -16,7 +18,9 @@
 
 ## English
 
-Pick any operator from SpineKernel or SpineTriton, starting from an existing test or an inference workload. Improve the implementation, tune tiling or find which inputs benefit. Choose an implementation supported by your device and software version. Comment on the task Issue with your operator, device, test plan and any cloud access needs.
+**[Sign up on Issue #2](https://github.com/spacemit-com/spacemit-open-contributions/issues/2)** · Start your PR description with `Refs #2`.
+
+Pick any operator from SpineKernel or SpineTriton, starting from an existing test or an inference workload. Improve the implementation, tune tiling or find which inputs benefit. Choose an implementation supported by your device and software version. To register, comment on the track Issue, e.g. `[Sign-up] Compare GEMM tile sizes`. If you need a cloud K3, mention that in the comment and follow the [application steps](../README.en.md#cloud).
 
 1. Compare two implementations or two sets of parameters on the same K1 or K3. Keep input, precision and thread settings fixed, and check output correctness first.
 2. Use the same warm-up and timing method for both runs. Repeat the test and include raw timings, units and how you summarized the results. Compare before and after separately for each input shape.

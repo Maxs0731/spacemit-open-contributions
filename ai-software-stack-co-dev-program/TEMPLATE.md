@@ -1,5 +1,9 @@
 # 作品名称 / Project title
 
+> 模板各字段必填，实测结果按作品类型填写对应项。欢迎补充脚本、图表等材料。
+>
+> Complete all fields and the applicable result items. You can also include scripts, charts or other supporting materials.
+
 作者与分工 / Authors and roles
 
 设备、系统和关键版本 / K1 or K3, OS and software versions

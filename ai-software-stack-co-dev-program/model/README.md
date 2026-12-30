@@ -1,10 +1,14 @@
 # 模型支持 · Model Support
 
-[赛题 Issue / Task Issue](https://github.com/spacemit-com/spacemit-open-contributions/issues?q=is%3Aissue%20in%3Atitle%20%22K3AI2026MODEL%22) · [活动规则](../README.md) · [English rules](../README.en.md) · [作品模板 / Report template](../TEMPLATE.md)
+**[模型支持 · 前往 Issue #1 留言报名](https://github.com/spacemit-com/spacemit-open-contributions/issues/1)** · [English](#english) · [活动规则](../README.md) · [English rules](../README.en.md) · [作品模板 / Report template](../TEMPLATE.md)
 
 ## 选你想适配的模型
 
-任选一个 ONNX 模型，在 K1 或 K3 上用 SpacemiT-EP 实测。可以从机器人、语音识别、计算机视觉或图像超分辨率入手，也欢迎尝试视觉语言动作模型（VLA），或探索 SpacemiT-EP 与 llama.cpp 怎样协同运行视觉语言模型（VLM）等多模态模型。选好后，在赛题 Issue 下写明应用场景、模型、设备、测试计划和云真机需求。
+从机器人、语音识别、计算机视觉、图像超分辨率等应用场景出发，**选一个你想适配的 ONNX 模型**，在 K3 或 K1 上用 [SpacemiT-EP](https://github.com/spacemit-com/spacemit-ep) 试一试。也欢迎挑战视觉语言动作模型（VLA），或探索 SpacemiT-EP 与 llama.cpp 协同运行多模态大模型（VLM 等）。
+
+你可以让 SpacemiT-EP 支持原本跑不通的模型，也可以在保证输出正确的前提下，让模型推理得更快。如果在适配过程中发现了 Bug，提交能够稳定复现问题的实测报告，同样可以参评。**我们尤其期待新应用场景和复杂模型的适配成果，这些探索也会是作品评选中的亮点。**
+
+留言即可报名，例如 `【报名】适配 Whisper tiny`。需要 K3 云真机时，在留言末尾加上“申请 K3 云真机”，再[填写申请表](../README.md#cloud)。提交作品时，PR 正文首行写 `Refs #1`。
 
 ## 实测与交付
 
@@ -14,11 +18,13 @@
 | 在保证输出正确的前提下缩短推理耗时 | 同一块设备、相同模型和输入下的输出校验，以及改动前后的原始计时记录 |
 | 复现模型加载失败、输出异常或意外回退 | 最小输入、触发条件、预期结果与实际报错或日志。分析计算分配时附 EP 执行记录，说明哪些环节由各组件执行 |
 
-参考[SpacemiT-EP 快速入门](https://github.com/spacemit-com/spacemit-ep/blob/main/doc/quick_start.md)和[ONNX 测试工具](https://github.com/spacemit-com/spacemit-ep/blob/main/doc/tools/onnx_test_runner/README.md)准备环境。完成后按[活动投稿示例](../README.md)提交。新应用场景和复杂模型是本赛道评选关注的方向。
+参考[SpacemiT-EP 快速入门](https://github.com/spacemit-com/spacemit-ep/blob/main/doc/quick_start.md)和[ONNX 测试工具](https://github.com/spacemit-com/spacemit-ep/blob/main/doc/tools/onnx_test_runner/README.md)准备环境。完成后按[活动投稿示例](../README.md)提交。
 
 ## English
 
-Choose an ONNX model and test with SpacemiT-EP on a K1 or K3. Robotics, speech recognition, computer vision and super-resolution are good starting points. You can also explore vision-language-action (VLA) models or combine SpacemiT-EP and llama.cpp to run multimodal models such as VLMs. Comment on the task Issue with your use case, model, device, test plan and any cloud access needs.
+**[Sign up on Issue #1](https://github.com/spacemit-com/spacemit-open-contributions/issues/1)** · Start your PR description with `Refs #1`.
+
+Choose an ONNX model and test with SpacemiT-EP on a K1 or K3. Robotics, speech recognition, computer vision and super-resolution are good starting points. You can also explore vision-language-action (VLA) models or combine SpacemiT-EP and llama.cpp to run multimodal models such as VLMs. To register, comment on the track Issue, e.g. `[Sign-up] Adapt Whisper tiny`. If you need a cloud K3, mention that in the comment and follow the [application steps](../README.en.md#cloud).
 
 - **Adapt a model**. Include the model version, input and preprocessing steps. Describe the original behavior and compare device output with a reference after the change.
 - **Speed up inference**. Check outputs first, then include raw timings before and after the change on the same device with the same model and input.
