@@ -2,9 +2,9 @@
 
 [English rules](README.en.md) · [作品模板](TEMPLATE.md) · [查看投稿](https://github.com/spacemit-com/spacemit-open-contributions/pulls?q=is%3Apr%20%28in%3Atitle%20%22%E8%BF%9B%E8%BF%AD%E6%97%B6%E7%A9%BA%20AI%20%E8%BD%AF%E4%BB%B6%E6%A0%88%E5%85%B1%E5%BB%BA%E8%AE%A1%E5%88%92%22%20OR%20in%3Atitle%20%22K3-AI-2026%22%29) · [仓库首页](../README.md)
 
-**征集时间　2026 年 12 月 30 日 12:00 至 2027 年 1 月 13 日 12:00（北京时间）**
+**征集时间　2026 年 12 月 30 日 至 2027 年 1 月 13 日 **
 
-面向全球个人和团队，支持中英文投稿。任选一条赛道，在 **K1 或 K3** 上完成实测，每份作品提交一条 PR。
+面向全球开发者，支持中英文投稿。任选一条赛道，在 **K1 或 K3** 上完成实测，每份作品提交一条 PR。
 
 ## 1. 选赛道，留言报名
 
